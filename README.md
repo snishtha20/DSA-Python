@@ -1,2 +1,10 @@
 # DSA-Python
 A collection of LeetCode questions to ace the coding interview! - Created using [Code to Git](https://github.com/im-anishraj/code-to-git)
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/snishtha20/DSA-Python/tree/master/0007-reverse-integer) |
+<!---LeetCode Topics End-->
