@@ -8,5 +8,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/snishtha20/DSA-Python/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/snishtha20/DSA-Python/tree/master/0009-palindrome-number) |
+| [0258-add-digits](https://github.com/snishtha20/DSA-Python/tree/master/0258-add-digits) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/snishtha20/DSA-Python/tree/master/2520-count-the-digits-that-divide-a-number) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/snishtha20/DSA-Python/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/snishtha20/DSA-Python/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
