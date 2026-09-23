@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/snishtha20/DSA-Python/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/snishtha20/DSA-Python/tree/master/0009-palindrome-number) |
 | [0258-add-digits](https://github.com/snishtha20/DSA-Python/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/snishtha20/DSA-Python/tree/master/0509-fibonacci-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/snishtha20/DSA-Python/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Simulation
@@ -45,13 +46,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/snishtha20/DSA-Python/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/snishtha20/DSA-Python/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 ## Array
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/snishtha20/DSA-Python/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/snishtha20/DSA-Python/tree/master/0485-max-consecutive-ones) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
