@@ -4,7 +4,5 @@ class Solution:
         for i in range(len(nums)):
             if i != nums[i]:
                 return i
-            elif len(nums) not in nums:
-                return len(nums)
-                
+        return len(nums)
 
