@@ -45,17 +45,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/snishtha20/DSA-Python/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/snishtha20/DSA-Python/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 ## Array
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/snishtha20/DSA-Python/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/snishtha20/DSA-Python/tree/master/0485-max-consecutive-ones) |
 ## Binary Search
@@ -66,4 +69,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
