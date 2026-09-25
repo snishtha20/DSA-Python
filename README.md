@@ -86,4 +86,8 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/snishtha20/DSA-Python/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
