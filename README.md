@@ -8,6 +8,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | ------- |
 | [0007-reverse-integer](https://github.com/snishtha20/DSA-Python/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/snishtha20/DSA-Python/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/snishtha20/DSA-Python/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/snishtha20/DSA-Python/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/snishtha20/DSA-Python/tree/master/0509-fibonacci-number) |
@@ -26,6 +27,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0026-remove-duplicates-from-sorted-array](https://github.com/snishtha20/DSA-Python/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/snishtha20/DSA-Python/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/snishtha20/DSA-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/snishtha20/DSA-Python/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/snishtha20/DSA-Python/tree/master/0283-move-zeroes) |
 ## String
 |  |
@@ -62,6 +64,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0026-remove-duplicates-from-sorted-array](https://github.com/snishtha20/DSA-Python/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/snishtha20/DSA-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/snishtha20/DSA-Python/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/snishtha20/DSA-Python/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/snishtha20/DSA-Python/tree/master/0485-max-consecutive-ones) |
