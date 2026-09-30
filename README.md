@@ -34,6 +34,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | ------- |
 | [0125-valid-palindrome](https://github.com/snishtha20/DSA-Python/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/snishtha20/DSA-Python/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/snishtha20/DSA-Python/tree/master/0387-first-unique-character-in-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0217-contains-duplicate](https://github.com/snishtha20/DSA-Python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/snishtha20/DSA-Python/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/snishtha20/DSA-Python/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
 |  |
 | ------- |
@@ -90,6 +92,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/snishtha20/DSA-Python/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -98,4 +101,8 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 |  |
 | ------- |
 | [1757-recyclable-and-low-fat-products](https://github.com/snishtha20/DSA-Python/tree/master/1757-recyclable-and-low-fat-products) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/snishtha20/DSA-Python/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
