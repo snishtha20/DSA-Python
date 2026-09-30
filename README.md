@@ -49,6 +49,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/snishtha20/DSA-Python/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/snishtha20/DSA-Python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/snishtha20/DSA-Python/tree/master/0242-valid-anagram) |
@@ -63,6 +64,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/snishtha20/DSA-Python/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/snishtha20/DSA-Python/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/snishtha20/DSA-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
