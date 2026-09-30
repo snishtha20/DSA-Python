@@ -50,12 +50,14 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/snishtha20/DSA-Python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/snishtha20/DSA-Python/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/snishtha20/DSA-Python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/snishtha20/DSA-Python/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 ## Array
@@ -65,6 +67,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/snishtha20/DSA-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/snishtha20/DSA-Python/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/snishtha20/DSA-Python/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/snishtha20/DSA-Python/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/snishtha20/DSA-Python/tree/master/0485-max-consecutive-ones) |
