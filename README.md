@@ -29,6 +29,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/snishtha20/DSA-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/snishtha20/DSA-Python/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/snishtha20/DSA-Python/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/snishtha20/DSA-Python/tree/master/0349-intersection-of-two-arrays) |
 ## String
 |  |
 | ------- |
@@ -55,6 +56,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0217-contains-duplicate](https://github.com/snishtha20/DSA-Python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/snishtha20/DSA-Python/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/snishtha20/DSA-Python/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/snishtha20/DSA-Python/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
 |  |
@@ -63,6 +65,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0217-contains-duplicate](https://github.com/snishtha20/DSA-Python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/snishtha20/DSA-Python/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/snishtha20/DSA-Python/tree/master/0349-intersection-of-two-arrays) |
 ## Array
 |  |
 | ------- |
@@ -74,12 +77,14 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0217-contains-duplicate](https://github.com/snishtha20/DSA-Python/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/snishtha20/DSA-Python/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/snishtha20/DSA-Python/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/snishtha20/DSA-Python/tree/master/0485-max-consecutive-ones) |
 ## Binary Search
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/snishtha20/DSA-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/snishtha20/DSA-Python/tree/master/0349-intersection-of-two-arrays) |
 ## Bit Manipulation
 |  |
 | ------- |
