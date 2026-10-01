@@ -52,6 +52,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/snishtha20/DSA-Python/tree/master/0001-two-sum) |
+| [0128-longest-consecutive-sequence](https://github.com/snishtha20/DSA-Python/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/snishtha20/DSA-Python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/snishtha20/DSA-Python/tree/master/0242-valid-anagram) |
@@ -71,6 +72,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | ------- |
 | [0001-two-sum](https://github.com/snishtha20/DSA-Python/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/snishtha20/DSA-Python/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0128-longest-consecutive-sequence](https://github.com/snishtha20/DSA-Python/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/snishtha20/DSA-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/snishtha20/DSA-Python/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/snishtha20/DSA-Python/tree/master/0189-rotate-array) |
@@ -110,4 +112,8 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/snishtha20/DSA-Python/tree/master/0387-first-unique-character-in-a-string) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/snishtha20/DSA-Python/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
