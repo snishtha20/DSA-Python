@@ -40,6 +40,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/snishtha20/DSA-Python/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/snishtha20/DSA-Python/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/snishtha20/DSA-Python/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -76,6 +77,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0001-two-sum](https://github.com/snishtha20/DSA-Python/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/snishtha20/DSA-Python/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/snishtha20/DSA-Python/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/snishtha20/DSA-Python/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/snishtha20/DSA-Python/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/snishtha20/DSA-Python/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/snishtha20/DSA-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
