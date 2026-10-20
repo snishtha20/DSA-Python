@@ -11,6 +11,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0189-rotate-array](https://github.com/snishtha20/DSA-Python/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/snishtha20/DSA-Python/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
+| [0507-perfect-number](https://github.com/snishtha20/DSA-Python/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/snishtha20/DSA-Python/tree/master/0509-fibonacci-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/snishtha20/DSA-Python/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Simulation
