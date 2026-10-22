@@ -1,12 +1,11 @@
 class Solution:
-    def addDigits(self, num: int) -> int:
-        n = num        
-        while n>=10:
-            result=0
-            while n>0:
-                ld = n%10
-                result+=ld
-                n=n//10
-            n = result
-        return n
+    def addDigits(self, num: int) -> int:    
+        if num<10:
+            return num
+        result =0
+        while num>0:
+            result+=num%10
+            num=num//10    
+        return self.addDigits(result)
+        
         
