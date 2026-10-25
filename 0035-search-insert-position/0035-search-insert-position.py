@@ -5,4 +5,4 @@ class Solution:
                 return i
             elif nums[i]> target:
                 return i        
-        return i+1
+        return len(nums)
