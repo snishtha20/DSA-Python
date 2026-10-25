@@ -81,6 +81,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0001-two-sum](https://github.com/snishtha20/DSA-Python/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/snishtha20/DSA-Python/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/snishtha20/DSA-Python/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/snishtha20/DSA-Python/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/snishtha20/DSA-Python/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/snishtha20/DSA-Python/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/snishtha20/DSA-Python/tree/master/0128-longest-consecutive-sequence) |
@@ -97,6 +98,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/snishtha20/DSA-Python/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/snishtha20/DSA-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/snishtha20/DSA-Python/tree/master/0349-intersection-of-two-arrays) |
