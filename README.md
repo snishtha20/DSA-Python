@@ -18,6 +18,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/snishtha20/DSA-Python/tree/master/0258-add-digits) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/snishtha20/DSA-Python/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Number Theory
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0283-move-zeroes](https://github.com/snishtha20/DSA-Python/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/snishtha20/DSA-Python/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/snishtha20/DSA-Python/tree/master/0349-intersection-of-two-arrays) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/snishtha20/DSA-Python/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String
 |  |
 | ------- |
@@ -95,6 +97,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0283-move-zeroes](https://github.com/snishtha20/DSA-Python/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/snishtha20/DSA-Python/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/snishtha20/DSA-Python/tree/master/0485-max-consecutive-ones) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/snishtha20/DSA-Python/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
 |  |
 | ------- |
