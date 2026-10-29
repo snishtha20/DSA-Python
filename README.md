@@ -13,11 +13,13 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/snishtha20/DSA-Python/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/snishtha20/DSA-Python/tree/master/0509-fibonacci-number) |
+| [1688-count-of-matches-in-tournament](https://github.com/snishtha20/DSA-Python/tree/master/1688-count-of-matches-in-tournament) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/snishtha20/DSA-Python/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Simulation
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/snishtha20/DSA-Python/tree/master/0258-add-digits) |
+| [1688-count-of-matches-in-tournament](https://github.com/snishtha20/DSA-Python/tree/master/1688-count-of-matches-in-tournament) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/snishtha20/DSA-Python/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Number Theory
 |  |
