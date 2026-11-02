@@ -14,6 +14,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0507-perfect-number](https://github.com/snishtha20/DSA-Python/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/snishtha20/DSA-Python/tree/master/0509-fibonacci-number) |
 | [1688-count-of-matches-in-tournament](https://github.com/snishtha20/DSA-Python/tree/master/1688-count-of-matches-in-tournament) |
+| [2396-strictly-palindromic-number](https://github.com/snishtha20/DSA-Python/tree/master/2396-strictly-palindromic-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/snishtha20/DSA-Python/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Simulation
 |  |
@@ -37,6 +38,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0344-reverse-string](https://github.com/snishtha20/DSA-Python/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/snishtha20/DSA-Python/tree/master/0349-intersection-of-two-arrays) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/snishtha20/DSA-Python/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2396-strictly-palindromic-number](https://github.com/snishtha20/DSA-Python/tree/master/2396-strictly-palindromic-number) |
 ## String
 |  |
 | ------- |
@@ -140,4 +142,8 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/snishtha20/DSA-Python/tree/master/0128-longest-consecutive-sequence) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/snishtha20/DSA-Python/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
