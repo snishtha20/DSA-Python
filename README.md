@@ -16,6 +16,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [1688-count-of-matches-in-tournament](https://github.com/snishtha20/DSA-Python/tree/master/1688-count-of-matches-in-tournament) |
 | [2396-strictly-palindromic-number](https://github.com/snishtha20/DSA-Python/tree/master/2396-strictly-palindromic-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/snishtha20/DSA-Python/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [3875-construct-uniform-parity-array-i](https://github.com/snishtha20/DSA-Python/tree/master/3875-construct-uniform-parity-array-i) |
 ## Simulation
 |  |
 | ------- |
@@ -102,6 +103,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0349-intersection-of-two-arrays](https://github.com/snishtha20/DSA-Python/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/snishtha20/DSA-Python/tree/master/0485-max-consecutive-ones) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/snishtha20/DSA-Python/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3875-construct-uniform-parity-array-i](https://github.com/snishtha20/DSA-Python/tree/master/3875-construct-uniform-parity-array-i) |
 ## Binary Search
 |  |
 | ------- |
