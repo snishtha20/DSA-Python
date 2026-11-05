@@ -13,6 +13,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0268-missing-number](https://github.com/snishtha20/DSA-Python/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/snishtha20/DSA-Python/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/snishtha20/DSA-Python/tree/master/0509-fibonacci-number) |
+| [1025-divisor-game](https://github.com/snishtha20/DSA-Python/tree/master/1025-divisor-game) |
 | [1688-count-of-matches-in-tournament](https://github.com/snishtha20/DSA-Python/tree/master/1688-count-of-matches-in-tournament) |
 | [2396-strictly-palindromic-number](https://github.com/snishtha20/DSA-Python/tree/master/2396-strictly-palindromic-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/snishtha20/DSA-Python/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -53,6 +54,7 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 | [0053-maximum-subarray](https://github.com/snishtha20/DSA-Python/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/snishtha20/DSA-Python/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/snishtha20/DSA-Python/tree/master/0509-fibonacci-number) |
+| [1025-divisor-game](https://github.com/snishtha20/DSA-Python/tree/master/1025-divisor-game) |
 ## Recursion
 |  |
 | ------- |
@@ -147,5 +149,14 @@ A collection of LeetCode and GeeksforGeeks questions to ace the coding interview
 ## Brainteaser
 |  |
 | ------- |
+| [1025-divisor-game](https://github.com/snishtha20/DSA-Python/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/snishtha20/DSA-Python/tree/master/2396-strictly-palindromic-number) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/snishtha20/DSA-Python/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/snishtha20/DSA-Python/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
